@@ -47,68 +47,43 @@
 
   <link rel="stylesheet" href="style.css" />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Passions+Conflict&family=Orbitron&family=Fira+Code&family=Six+Caps" />
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" />
 </head>
 
 <body class="body">
-  <audio loop="" id="audioPlayer" style="display: none">
-    <source src="src/mp3/preloader.mp3" type="audio/mp3" />
-  </audio>
-  <div id="preloader"></div>
   <noscript>Allow Javascript</noscript>
 
-  <header>
-    <div class="cursor-inner" id="cursor-inner"></div>
-    <div class="cursor-outer" id="cursor-outer"></div>
-
+  <header id="site-header">
     <div class="navbar" id="navbar">
-      <div class="hey">Hello!</div>
-      <div class="logo" tabindex="0" aria-label="Sivaji Donga">
-        <div class="logo-top">
-          <img src="src/png/nav-portfolio-icon.png" alt="animation-head" id="nav-portfolio-icon" />
-        </div>
-      </div>
-      <div class="navbar-tabs" id="navbar-tabs">
+      <a href="#home" class="brand-logo" aria-label="Sivaji Donga Home">
+        <span class="brand-badge" aria-hidden="true">SD</span>
+        <span class="brand-name">Sivaji<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="navbar-tabs" id="navbar-tabs" aria-label="Primary navigation">
         <ul class="navbar-tabs-ul">
-          <li class="home activeThistab navbar-tabs-li" data-aos="fade-down" data-aos-delay="100">
-            <a href="#home" tabindex="0" aria-label="Home menu button">
-              &#60;/Home&#62;
-            </a>
+          <li class="home activeThistab navbar-tabs-li">
+            <a href="#home" aria-label="Home">Home</a>
           </li>
-
-          <li class="about navbar-tabs-li" data-aos="fade-down" data-aos-delay="300">
-            <a href="#about" aria-label="about menu button">
-              &#60;/AboutMe&#62;
-            </a>
+          <li class="about navbar-tabs-li">
+            <a href="#about" aria-label="About">About</a>
           </li>
-
-          <li class="education navbar-tabs-li" data-aos="fade-down" data-aos-delay="500">
-            <a href="#education" aria-label="education menu button">
-              &#60;/Education&#62;
-            </a>
+          <li class="education navbar-tabs-li">
+            <a href="#education" aria-label="Education">Education</a>
           </li>
-
-          <li class="skills navbar-tabs-li" data-aos="fade-down" data-aos-delay="700">
-            <a href="#skills" aria-label="skills menu button">
-              &#60;/Skills&#62;
-            </a>
+          <li class="skills navbar-tabs-li">
+            <a href="#skills" aria-label="Skills">Skills</a>
           </li>
-
-          <li class="projects navbar-tabs-li" data-aos="fade-down" data-aos-delay="900">
-            <a href="#projects" aria-label="projects menu button">
-              &#60;/Projects&#62;
-            </a>
+          <li class="projects navbar-tabs-li">
+            <a href="#projects" aria-label="Projects">Projects</a>
           </li>
-
-          <li class="contact navbar-tabs-li" data-aos="fade-down" data-aos-delay="900">
-            <a href="#contact" aria-label="contact menu button">
-              &#60;/Contact&#62;
-            </a>
+          <li class="contact navbar-tabs-li">
+            <a href="#contact" aria-label="Contact">Contact</a>
           </li>
         </ul>
-      </div>
-
+      </nav>
     </div>
   </header>
 
@@ -128,167 +103,108 @@
     <div class="mobiletogglemenu" id="mobiletogglemenu">
       <ul class="mobile-navbar-tabs-ul" id="mobile-ul">
         <li id="home-mobile-tab" class="mobile-navbar-tabs-li home activeThismobiletab" onclick="hidemenubyli()">
-          <a href="#home" tabindex="0" aria-label="Home menu button">
-            &#60;/Home&#62;
-          </a>
+          <a href="#home" aria-label="Home">Home</a>
         </li>
-
         <li id="aboutme-mobile-tab" class="mobile-navbar-tabs-li about" onclick="hidemenubyli()">
-          <a href="#about" tabindex="0" aria-label="about menu button">
-            &#60;/AboutMe&#62;
-          </a>
+          <a href="#about" aria-label="About">About</a>
         </li>
         <li id="education-mobile-tab" class="mobile-navbar-tabs-li education" onclick="hidemenubyli()">
-          <a href="#education" tabindex="0" aria-label="education menu button">
-            &#60;/Education&#62;
-          </a>
+          <a href="#education" aria-label="Education">Education</a>
         </li>
         <li id="skills-mobile-tab" class="mobile-navbar-tabs-li skills" onclick="hidemenubyli()">
-          <a href="#skills" tabindex="0" aria-label="skills menu button">
-            &#60;/Skills&#62;
-          </a>
+          <a href="#skills" aria-label="Skills">Skills</a>
         </li>
         <li id="projects-mobile-tab" class="mobile-navbar-tabs-li projects" onclick="hidemenubyli()">
-          <a href="#projects" tabindex="0" aria-label="projects menu button">
-            &#60;/Projects&#62;
-          </a>
+          <a href="#projects" aria-label="Projects">Projects</a>
         </li>
         <li id="contact-mobile-tab" class="mobile-navbar-tabs-li contact" onclick="hidemenubyli()">
-          <a href="#contact" tabindex="0" aria-label="contact menu button">
-            &#60;/Contact&#62;
-          </a>
+          <a href="#contact" aria-label="Contact">Contact</a>
         </li>
       </ul>
     </div>
 
 
     <section class="landing-page-container" id="home">
-      <div class="blob"></div>
-
       <div class="text-content">
-        <article id="hello-friend" data-aos="fade-up" data-aos-delay="0">
-          <p class="jello">N</p>
-          <p class="jello">a</p>
-          <p class="jello">m</p>
-          <p class="jello">a</p>
-          <p class="jello">s</p>
-          <p class="jello">t</p>
-          <p class="jello">e</p>
-          <p class="jello">(</p>
-          <p class="jello">)</p>
-          <p class="jello">;</p>
-          &nbsp;
-          <p class="jello">I</p>
-          <p class="jello">'</p>
-          <p class="jello">m</p>
-        </article>
-        <article id="name" data-aos="fade-up" data-aos-delay="200">
-                    <p class="jello">S</p>
-          <p class="jello">i</p>
-          <p class="jello">v</p>
-          <p class="jello">a</p>
-          <p class="jello">j</p>
-          <p class="jello">i</p>
-
-          &nbsp;
-          <p class="jello">D</p>
-          <p class="jello">o</p>
-          <p class="jello">n</p>
-          <p class="jello">g</p>
-          <p class="jello">a</p>
-
-          <p class="jello">.</p>
-        </article>
-
-        <p id="info-para" data-aos="fade-up" data-aos-delay="600">
-          I'm a Computer Science graduate.<br />
-          <br />
-          Passionate about Software Engineering - SWE, Python development, integrating AI into applications.
+        <p class="hero-greeting" id="hello-friend" data-aos="fade-up" data-aos-delay="0">
+          Namaste, I'm
         </p>
-        <div class="contact-btn-div" data-aos="fade-up" data-aos-delay="800">
-          <a href="mailto:dsivaji9100@gmail.com" tabindex="-1">
-            <button class="letsTalkBtn">
-              <p class="letsTalkBtn-text">Let's Talk!</p>
-              <span class="letsTalkBtn-BG"></span>
-            </button></a>
-          <div class="setting-container" id="setting-container">
-            <input type="checkbox" id="switchforsetting" onclick="settingtoggle()" />
+        <h1 class="hero-title" id="name" data-aos="fade-up" data-aos-delay="100">
+          <span class="hero-name-white">Sivaji</span>
+          <span class="hero-name-green">Donga.</span>
+        </h1>
 
-            <label for="switchforsetting" class="needtobeinvert" id="labelforsetting" tabindex="0"
-              aria-label="settings for sound and appearance"></label>
+        <p id="info-para" data-aos="fade-up" data-aos-delay="200">
+          Computer Science graduate &amp; AI/ML enthusiast focused on backend engineering and Python.
+        </p>
 
-            <div class="visualmodetogglebuttoncontainer" id="visualmodetogglebuttoncontainer">
-              <input type="checkbox" id="switchforvisualmode" onclick="visualmode()" />
-              <label for="switchforvisualmode" id="labelforvisualmode" tabindex="0"
-                aria-label="switch appearance"></label>
-            </div>
-
-            <div class="soundtogglebuttoncontainer" id="soundtogglebuttoncontainer">
-              <input type="checkbox" id="switchforsound" onclick="playpause()" />
-              <label for="switchforsound" id="labelforsound" tabindex="0" aria-label="switch sound"
-                class="needtobeinvert"></label>
-            </div>
-          </div>
-
+        <div class="contact-btn-div" data-aos="fade-up" data-aos-delay="300">
+          <a href="mailto:dsivaji9100@gmail.com" class="btn-oled-primary">Let's Talk</a>
+          <button type="button" class="btn-oled-ghost" onclick="openResume()">Resume</button>
         </div>
-
       </div>
 
-      <div class="hero-visual" data-aos="fade-up" data-aos-delay="900">
-        <div class="hero-visual-glow"></div>
-        <div class="hero-visual-frame">
+      <div class="hero-visual" data-aos="fade-up" data-aos-delay="250">
+        <div class="hero-photo-frame">
           <img src="project_images/Sivaji_cropped.jpg" alt="Sivaji Donga" />
         </div>
       </div>
-
     </section>
 
     <section class="about-section-container" id="about" data-aos="fade-up">
       <div class="about-section">
-        <div class="section-heading">
-          <h2 class="section-heading-article" tabindex="0" aria-label="About me heading">
-            &#60;/AboutMe&#62;
-          </h2>
-          <p class="sectionHeadingP"></p>
+        <div class="oled-section-heading">
+          <span class="section-dot section-dot--purple" aria-hidden="true"></span>
+          <h2 class="oled-section-title" tabindex="0" aria-label="About me heading">About</h2>
         </div>
 
         <div class="info-dp-section">
           <div class="about-info">
             <p tabindex="0">
-            I am a recent Computer Science graduate from Swarnandhra College of Engineering and Technology, specializing in Data Science. 
+              I am a recent Computer Science graduate from Swarnandhra College of Engineering and Technology, specializing in Data Science.
             </p>
-            <br />
             <p tabindex="0">
-            I have good knowledge in Python with familiarity in AI/ML and AWS services.
+              I have strong foundational knowledge in Python with hands-on experience in AI/ML and AWS cloud services.
             </p>
-            <br />
             <p tabindex="0">
-            I am actively seeking a Software Engineer - SWE position where I can focus on writing clean code and building reliable backend systems.
+              I am actively seeking a Software Engineer (SWE) position where I can focus on writing clean code and building reliable backend systems.
             </p>
 
-            <div style="margin-top: 20px;">
-              <p style="font-size: 1.8rem; font-weight: 600; color: var(--color-white); margin-bottom: 15px;">Resume</p>
-              <div style="display: flex; gap: 15px; align-items: center;">
-                <button class="resume-btn" id="preview-btn" onclick="previewResume()">
-                  <div class="sign">
-                    <svg viewBox="0 0 576 512">
-                      <path d="M572.52 241.4C518.29 135.59 410.93 64 288 64S57.68 135.64 3.48 241.41a32.35 32.35 0 0 0 0 29.19C57.71 376.41 165.07 448 288 448s230.32-71.64 284.52-177.41a32.35 32.35 0 0 0 0-29.19zM288 400a144 144 0 1 1 144-144 143.93 143.93 0 0 1-144 144zm0-240a96 96 0 1 0 96 96 96.11 96.11 0 0 0-96-96z" />
-                    </svg>
-                  </div>
-                  <div class="text">Preview</div>
+            <div class="about-resume-block">
+              <span class="about-resume-label">Resume</span>
+              <div class="about-resume-actions">
+                <button class="btn-oled-ghost btn-oled-sm" id="preview-btn" type="button" onclick="previewResume()">
+                  <svg viewBox="0 0 576 512" aria-hidden="true">
+                    <path d="M572.52 241.4C518.29 135.59 410.93 64 288 64S57.68 135.64 3.48 241.41a32.35 32.35 0 0 0 0 29.19C57.71 376.41 165.07 448 288 448s230.32-71.64 284.52-177.41a32.35 32.35 0 0 0 0-29.19zM288 400a144 144 0 1 1 144-144 143.93 143.93 0 0 1-144 144zm0-240a96 96 0 1 0 96 96 96.11 96.11 0 0 0-96-96z" />
+                  </svg>
+                  <span>Preview</span>
                 </button>
-                <button class="resume-btn" id="resume-btn" onclick="openURL()">
-              <div class="sign">
-                <svg viewBox="0 0 640 512">
-                  <path
-                    d="M144 480C64.5 480 0 415.5 0 336c0-62.8 40.2-116.2 96.2-135.9c-.1-2.7-.2-5.4-.2-8.1c0-88.4 71.6-160 160-160c59.3 0 111 32.2 138.7 80.2C409.9 102 428.3 96 448 96c53 0 96 43 96 96c0 12.2-2.3 23.8-6.4 34.6C596 238.4 640 290.1 640 352c0 70.7-57.3 128-128 128H144zm79-167l80 80c9.4 9.4 24.6 9.4 33.9 0l80-80c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-39 39V184c0-13.3-10.7-24-24-24s-24 10.7-24 24V318.1l-39-39c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9z" />
-                </svg>
-              </div>
-
-              <div class="text">Download</div>
-            </button>
+                <button class="btn-oled-primary btn-oled-sm" id="resume-btn" type="button" onclick="openURL()">
+                  <svg viewBox="0 0 640 512" aria-hidden="true">
+                    <path d="M144 480C64.5 480 0 415.5 0 336c0-62.8 40.2-116.2 96.2-135.9c-.1-2.7-.2-5.4-.2-8.1c0-88.4 71.6-160 160-160c59.3 0 111 32.2 138.7 80.2C409.9 102 428.3 96 448 96c53 0 96 43 96 96c0 12.2-2.3 23.8-6.4 34.6C596 238.4 640 290.1 640 352c0 70.7-57.3 128-128 128H144zm79-167l80 80c9.4 9.4 24.6 9.4 33.9 0l80-80c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-39 39V184c0-13.3-10.7-24-24-24s-24 10.7-24 24V318.1l-39-39c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9z" />
+                  </svg>
+                  <span>Download</span>
+                </button>
               </div>
             </div>
+          </div>
+
+          <div class="terminal-card" aria-label="Developer profile JSON">
+            <div class="terminal-header">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="terminal-dot terminal-dot--red"></span>
+                <span class="terminal-dot terminal-dot--yellow"></span>
+                <span class="terminal-dot terminal-dot--green"></span>
+              </div>
+              <span class="terminal-filename">about.json</span>
+            </div>
+            <pre class="terminal-body"><code><span class="json-punct">{</span>
+  <span class="json-key">"name"</span><span class="json-punct">:</span> <span class="json-str">"Sivaji Donga"</span><span class="json-punct">,</span>
+  <span class="json-key">"role"</span><span class="json-punct">:</span> <span class="json-str">"Software Engineer"</span><span class="json-punct">,</span>
+  <span class="json-key">"focus"</span><span class="json-punct">:</span> <span class="json-punct">[</span><span class="json-str">"Backend"</span><span class="json-punct">,</span> <span class="json-str">"Python"</span><span class="json-punct">,</span> <span class="json-str">"AI/ML"</span><span class="json-punct">],</span>
+  <span class="json-key">"cloud"</span><span class="json-punct">:</span> <span class="json-punct">[</span><span class="json-str">"AWS"</span><span class="json-punct">,</span> <span class="json-str">"Docker"</span><span class="json-punct">],</span>
+  <span class="json-key">"status"</span><span class="json-punct">:</span> <span class="json-str">"Open to work ✓"</span>
+<span class="json-punct">}</span></code></pre>
           </div>
         </div>
       </div>
@@ -297,17 +213,15 @@
 
     <section class="education-section-container" id="education">
       <div class="education-section">
-        <div class="section-heading" data-aos="fade-up">
-          <h2 class="section-heading-article" tabindex="0" aria-label="Education heading">
-            &#60;/Education&#62;
-          </h2>
-          <p class="sectionHeadingP"></p>
+        <div class="oled-section-heading" data-aos="fade-up">
+          <span class="section-dot section-dot--gold" aria-hidden="true"></span>
+          <h2 class="oled-section-title" tabindex="0" aria-label="Education heading">Education &amp; Certifications</h2>
         </div>
 
         <div class="education-grid">
           <div class="education-column" data-aos="fade-up">
             <div class="column-heading">
-              <span class="column-icon" aria-hidden="true">
+              <span class="column-icon column-icon--purple" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v10A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5v-10Z"/>
                   <path d="M8 7h8"/>
@@ -321,24 +235,30 @@
 
             <div class="education-list">
               <article class="education-item">
-                <h4>Swarnandhra College of Engineering &amp; Technology, Narsapur</h4>
-                <p>B.Tech, CSE-Data Science</p>
+                <div class="oled-card-title-row">
+                  <span class="oled-card-dot oled-card-dot--purple" aria-hidden="true"></span>
+                  <h4>Swarnandhra College of Engineering &amp; Technology, Narsapur</h4>
+                </div>
+                <p>B.Tech, CSE — Data Science</p>
                 <p>CGPA 8.45/10</p>
-                <span>2022 - 2026</span>
+                <span>2022 — 2026</span>
               </article>
 
               <article class="education-item">
-                <h4>S.V.K.P Jr College, Vasavi Penugonda</h4>
+                <div class="oled-card-title-row">
+                  <span class="oled-card-dot oled-card-dot--purple" aria-hidden="true"></span>
+                  <h4>S.V.K.P Jr College, Vasavi Penugonda</h4>
+                </div>
                 <p>Intermediate, Computer Science &amp; Engineering</p>
                 <p>Marks 931/1000</p>
-                <span>2020 - 2022</span>
+                <span>2020 — 2022</span>
               </article>
             </div>
           </div>
 
           <div class="education-column" data-aos="fade-up">
             <div class="column-heading">
-              <span class="column-icon" aria-hidden="true">
+              <span class="column-icon column-icon--gold" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M8 11V4.5A1.5 1.5 0 0 1 9.5 3h5A1.5 1.5 0 0 1 16 4.5V11"/>
                   <path d="M7 11h10l1.2 6.8A1.8 1.8 0 0 1 16.4 19H7.6a1.8 1.8 0 0 1-1.8-1.2L4.6 11H7Z"/>
@@ -355,8 +275,11 @@
                   <img src="src/png/aws.png" alt="AWS icon" />
                 </div>
                 <div class="certification-content">
-                  <h4>AWS Certified Cloud Practitioner CLF-C02</h4>
-                  <a href="https://drive.google.com/file/d/1-6equ9IYQnnRvlfCLFraMoPw6qXaBJ8M/view?usp=drive_link" target="_blank" rel="noreferrer">View Certificate</a>
+                  <div class="oled-card-title-row">
+                    <span class="oled-card-dot oled-card-dot--gold" aria-hidden="true"></span>
+                    <h4>AWS Certified Cloud Practitioner CLF-C02</h4>
+                  </div>
+                  <a href="https://drive.google.com/file/d/1-6equ9IYQnnRvlfCLFraMoPw6qXaBJ8M/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Certificate <span class="link-arrow" aria-hidden="true">&rarr;</span></a>
                 </div>
               </article>
 
@@ -365,8 +288,11 @@
                   <img src="src/png/github-light.png" alt="GitHub icon" />
                 </div>
                 <div class="certification-content">
-                  <h4>Microsoft GitHub Foundations GH-900</h4>
-                  <a href="https://drive.google.com/file/d/1okidH0zhgFZot6VfoQbAzCP2LssnnSsI/view?usp=drive_link" target="_blank" rel="noreferrer">View Certificate</a>
+                  <div class="oled-card-title-row">
+                    <span class="oled-card-dot oled-card-dot--gold" aria-hidden="true"></span>
+                    <h4>Microsoft GitHub Foundations GH-900</h4>
+                  </div>
+                  <a href="https://drive.google.com/file/d/1okidH0zhgFZot6VfoQbAzCP2LssnnSsI/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Certificate <span class="link-arrow" aria-hidden="true">&rarr;</span></a>
                 </div>
               </article>
 
@@ -375,8 +301,11 @@
                   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB icon" />
                 </div>
                 <div class="certification-content">
-                  <h4>MongoDB Associate Developer Python C100DEV</h4>
-                  <a href="https://drive.google.com/file/d/1fKssQXrE6bG4Yqxo6WLNbNx8Kbm2-X1Z/view?usp=drive_link" target="_blank" rel="noreferrer">View Certificate</a>
+                  <div class="oled-card-title-row">
+                    <span class="oled-card-dot oled-card-dot--gold" aria-hidden="true"></span>
+                    <h4>MongoDB Associate Developer Python C100DEV</h4>
+                  </div>
+                  <a href="https://drive.google.com/file/d/1fKssQXrE6bG4Yqxo6WLNbNx8Kbm2-X1Z/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Certificate <span class="link-arrow" aria-hidden="true">&rarr;</span></a>
                 </div>
               </article>
             </div>
@@ -390,157 +319,177 @@
 
     <section class="skills-section-container" id="skills">
       <div class="skills-section">
-        <div class="section-heading" data-aos="fade-up">
-          <h2 class="section-heading-article" tabindex="0" aria-label="skills heading">
-            &#60;/Skills&#62;
-          </h2>
-          <p class="sectionHeadingP"></p>
+        <div class="oled-section-heading" data-aos="fade-up">
+          <span class="section-dot section-dot--blue" aria-hidden="true"></span>
+          <h2 class="oled-section-title" tabindex="0" aria-label="Tech Stack heading">Tech Stack</h2>
         </div>
 
-        <div class="frontend-dev-section">
-          <h3 class="frontend-dev-heading" data-aos="fade-up" tabindex="0"
-            aria-label="As a frontend a developer these are the skills i have">
-            Tech Stack
-          </h3>
-          <ul class="tech-stack-wrapper">
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python skill"
-                class="tech-stack-logo" />
-              <span class="tooltip">Python</span>
-            </li>
+        <div class="tech-groups" data-aos="fade-up">
+          <div class="tech-group">
+            <h3 class="tech-group-label">Languages</h3>
+            <ul class="tech-pill-list">
+              <li class="tech-pill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="" class="tech-pill-icon" />
+                <span>Python</span>
+              </li>
+              <li class="tech-pill">
+                <img src="./src/png/js-icon.png" alt="" class="tech-pill-icon" />
+                <span>JavaScript</span>
+              </li>
+              <li class="tech-pill">
+                <img src="./src/png/htmllogo.png" alt="" class="tech-pill-icon" />
+                <span>HTML</span>
+              </li>
+              <li class="tech-pill">
+                <img src="./src/png/csslogo.png" alt="" class="tech-pill-icon" />
+                <span>CSS</span>
+              </li>
+            </ul>
+          </div>
 
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/fastapi.png" alt="fastapi skill"
-                class="tech-stack-logo" />
-              <span class="tooltip">FastAPI</span>
-            </li>
+          <div class="tech-group">
+            <h3 class="tech-group-label">Frameworks</h3>
+            <ul class="tech-pill-list">
+              <li class="tech-pill">
+                <img src="./src/png/fastapi.png" alt="" class="tech-pill-icon" />
+                <span>FastAPI</span>
+              </li>
+              <li class="tech-pill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="" class="tech-pill-icon" />
+                <span>Django</span>
+              </li>
+            </ul>
+          </div>
 
+          <div class="tech-group">
+            <h3 class="tech-group-label">Cloud &amp; DevOps</h3>
+            <ul class="tech-pill-list">
+              <li class="tech-pill">
+                <img src="./src/png/aws.png" alt="" class="tech-pill-icon" />
+                <span>AWS</span>
+              </li>
+              <li class="tech-pill">
+                <img src="./src/png/docker-moby.png" alt="" class="tech-pill-icon" />
+                <span>Docker</span>
+              </li>
+              <li class="tech-pill">
+                <img src="./src/png/git.png" alt="" class="tech-pill-icon" />
+                <span>Git</span>
+              </li>
+              <li class="tech-pill">
+                <img src="./src/png/github-light.png" alt="" class="tech-pill-icon" />
+                <span>GitHub</span>
+              </li>
+            </ul>
+          </div>
 
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="django skill"
-                class="tech-stack-logo" />
-              <span class="tooltip">Django</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/aws.png"
-                alt="aws skill" class="tech-stack-logo" />
-              <span class="tooltip">AWS</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/docker-moby.png" alt="docker skill" class="tech-stack-logo" />
-              <span class="tooltip">Docker</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/postgresql.png" alt="postgresql skill" class="tech-stack-logo" />
-              <span class="tooltip">PostgreSQL</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql skill"
-                class="tech-stack-logo" />
-              <span class="tooltip">MySQL</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg"
-                alt="mongodb skill" class="tech-stack-logo" />
-              <span class="tooltip">MongoDB</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/git.png" alt="git skill" class="tech-stack-logo" />
-              <span class="tooltip">Git</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/github-light.png" alt="github skill" class="tech-stack-logo" />
-              <span class="tooltip">GitHub</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/prompt_engineer.png" alt="prompt engineering skill" class="tech-stack-logo" />
-              <span class="tooltip">Prompt Engineering</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/htmllogo.png" alt="Html skill" class="tech-stack-logo" />
-              <span class="tooltip">HTML</span>
-            </li>
-            <li class="tech-stack-box" data-aos="fade-up">
-              <img src="./src/png/csslogo.png" alt="css skill" class="tech-stack-logo" />
-              <span class="tooltip">CSS</span>
-            </li>
+          <div class="tech-group">
+            <h3 class="tech-group-label">Databases</h3>
+            <ul class="tech-pill-list">
+              <li class="tech-pill">
+                <img src="./src/png/postgresql.png" alt="" class="tech-pill-icon" />
+                <span>PostgreSQL</span>
+              </li>
+              <li class="tech-pill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="" class="tech-pill-icon" />
+                <span>MySQL</span>
+              </li>
+              <li class="tech-pill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="" class="tech-pill-icon" />
+                <span>MongoDB</span>
+              </li>
+            </ul>
+          </div>
 
-
-          </ul>
+          <div class="tech-group">
+            <h3 class="tech-group-label">AI &amp; Tooling</h3>
+            <ul class="tech-pill-list">
+              <li class="tech-pill">
+                <img src="./src/png/prompt_engineer.png" alt="" class="tech-pill-icon" />
+                <span>Prompt Engineering</span>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- PROJECT SECTION: replace your existing projects section with this -->
+    <!-- PROJECT SECTION -->
     <section class="projects-section-container" id="projects">
       <div class="projects-section-div">
-        <div class="section-heading" data-aos="fade-up">
-          <h2 class="section-heading-article" tabindex="0" aria-label="My projects starts from here">
-            &#60;/Projects&#62;
-          </h2>
-          <p class="sectionHeadingP"></p>
+        <div class="oled-section-heading" data-aos="fade-up">
+          <span class="section-dot section-dot--green" aria-hidden="true"></span>
+          <h2 class="oled-section-title" tabindex="0" aria-label="Projects heading">Projects</h2>
         </div>
 
-        <div class="project-boxes-div project-cards-grid">
+        <div class="project-cards-grid">
 
           <!-- Project 1 -->
           <article class="project-card" data-aos="fade-up">
-            <div class="project-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3 19 6v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z"/>
-                <path d="m9 12 2 2 4-4"/>
-              </svg>
+            <div class="oled-card-title-row">
+              <span class="oled-card-dot oled-card-dot--green" aria-hidden="true"></span>
+              <h3 class="project-card-title">Mpox Classification &amp; Outbreak Prediction</h3>
             </div>
-            <h3 class="project-card-title">Mpox Classification &amp; Outbreak Prediction</h3>
             <p class="project-card-description">
-              AI-powered skin lesion classification and outbreak risk prediction using deep learning.
+              AI-powered skin lesion classification and outbreak risk prediction using deep learning, Flask, ONNX, Docker, and AWS EC2.
             </p>
             <div class="project-tech-tags">
               <span>Python</span><span>Flask</span><span>ONNX</span><span>Docker</span><span>AWS EC2</span>
             </div>
-            <button class="project-details-button" type="button" data-project="mpox">View Details</button>
+            <div class="project-card-actions">
+              <button class="project-details-button" type="button" data-project="mpox">
+                View Details <span class="link-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <div class="project-ext-links">
+                <a href="https://github.com/sivaji932/MPOX-Detection-and-Outbreak-Prediction.git" target="_blank" rel="noopener noreferrer" class="project-ext-link">GitHub &#8599;</a>
+                <a href="https://www.linkedin.com/posts/sivaji-donga-732a13275_machinelearning-deeplearning-devops-ugcPost-7458209047394275329-NyV9/" target="_blank" rel="noopener noreferrer" class="project-ext-link">LinkedIn &#8599;</a>
+              </div>
+            </div>
           </article>
 
           <!-- Project 2 -->
           <article class="project-card" data-aos="fade-up">
-            <div class="project-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="18" height="18" rx="3"/>
-                <circle cx="8.5" cy="8.5" r="1.5"/>
-                <path d="m21 15-5-5L5 21"/>
-                <path d="M15 3v4m-2-2h4"/>
-              </svg>
+            <div class="oled-card-title-row">
+              <span class="oled-card-dot oled-card-dot--blue" aria-hidden="true"></span>
+              <h3 class="project-card-title">Role-Based Photo Sharing Platform</h3>
             </div>
-            <h3 class="project-card-title">Role-Based Photo Sharing Platform</h3>
             <p class="project-card-description">
-              Secure photo-sharing backend with role-based access, optimized database queries, and S3 media delivery.
+              Secure photo-sharing backend with role-based access, JWT authentication, optimized PostgreSQL queries, and AWS S3 presigned media delivery.
             </p>
             <div class="project-tech-tags">
               <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>JWT</span><span>AWS S3</span>
             </div>
-            <button class="project-details-button" type="button" data-project="photos">View Details</button>
+            <div class="project-card-actions">
+              <button class="project-details-button" type="button" data-project="photos">
+                View Details <span class="link-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <div class="project-ext-links">
+                <a href="https://github.com/sivaji932/Role-Based-Photo-Sharing-Platform" target="_blank" rel="noopener noreferrer" class="project-ext-link">GitHub &#8599;</a>
+              </div>
+            </div>
           </article>
 
           <!-- Project 3 -->
           <article class="project-card" data-aos="fade-up">
-            <div class="project-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M7 18a4 4 0 0 1-.5-7.96A5.5 5.5 0 0 1 17.5 10a3.5 3.5 0 1 1 0 7H7Z"/>
-                <path d="M12 10v6"/>
-                <path d="m9.5 13.5 2.5-2.5 2.5 2.5"/>
-              </svg>
+            <div class="oled-card-title-row">
+              <span class="oled-card-dot oled-card-dot--gold" aria-hidden="true"></span>
+              <h3 class="project-card-title">Serverless Image Labeling Pipeline</h3>
             </div>
-            <h3 class="project-card-title">Serverless Image Labeling Pipeline</h3>
             <p class="project-card-description">
-              Event-driven image processing with AWS Rekognition and automated bounding-box generation.
+              Event-driven image processing triggered by S3 events using AWS Lambda, Rekognition object detection, and automated bounding-box generation.
             </p>
             <div class="project-tech-tags">
               <span>Python</span><span>AWS Lambda</span><span>S3</span><span>Rekognition</span><span>IAM</span>
             </div>
-            <button class="project-details-button" type="button" data-project="labeling">View Details</button>
+            <div class="project-card-actions">
+              <button class="project-details-button" type="button" data-project="labeling">
+                View Details <span class="link-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+              <div class="project-ext-links">
+                <a href="https://github.com/sivaji932/AWS-Lambda-Image-Annotation-with-Rekognition.git" target="_blank" rel="noopener noreferrer" class="project-ext-link">GitHub &#8599;</a>
+                <a href="https://www.linkedin.com/posts/sivaji-donga-732a13275_aws-amazonrekognition-serverless-activity-7393684656690294785-df01" target="_blank" rel="noopener noreferrer" class="project-ext-link">LinkedIn &#8599;</a>
+              </div>
+            </div>
           </article>
 
         </div>
@@ -576,16 +525,36 @@
       </section>
     </div>
 
+    <!-- STATS ROW -->
+    <section class="stats-section-container" aria-label="Highlights">
+      <div class="stats-grid" data-aos="fade-up">
+        <div class="stat-item">
+          <span class="stat-value stat-value--green" data-count="3" data-suffix="+">3+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value stat-value--blue" data-count="8.45" data-decimals="2">8.45</span>
+          <span class="stat-label">CGPA</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value stat-value--gold" data-count="3">3</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value stat-value--rose" data-count="5" data-suffix="+">5+</span>
+          <span class="stat-label">Tech Areas</span>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <section class="contact-section-container" id="contact">
     <div class="contact-section">
-        <div class="section-heading" data-aos="fade-up">
-          <h2 class="section-heading-article" tabindex="0" aria-label="contact heading">
-            &#60;/Contact&#62;
-          </h2>
-          <p class="sectionHeadingP"></p>
-        </div>
+      <div class="oled-section-heading" data-aos="fade-up">
+        <span class="section-dot section-dot--rose" aria-hidden="true"></span>
+        <h2 class="oled-section-title" tabindex="0" aria-label="Contact heading">Contact</h2>
+      </div>
 
       <div class="contact-grid">
         <div class="contact-info-column" data-aos="fade-up">
@@ -654,53 +623,36 @@
   </section>
 
   <footer id="footer">
-    <button class="fas" id="backtotopbutton" onclick="scrolltoTopfunction()">
-      <article aria-label="Back to top">&#8592;BACK TO TOP</article>
+    <button id="backtotopbutton" type="button" onclick="scrolltoTopfunction()" aria-label="Back to top">
+      &#8593; Top
     </button>
-    <div class="footer-background">
-      <div class="footer-blob"></div>
-    </div>
-    <div class="footer-foreground">
-      <div class="footercontainer">
-        <div class="two-words">
-          <article tabindex="0" aria-label="Learning, Living and Leveling Up, my quote">
-            Learning, Living and Leveling Up.
-          </article>
-        </div>
-        <div class="social-media-container">
-          <div class="getintouch-heading">
-            <article>GetinTouch();</article>
-          </div>
-          <div class="logos">
+    <div class="footercontainer">
+      <p class="footer-quote" tabindex="0">Learning, Living and Leveling Up.</p>
 
-            <a href="https://www.linkedin.com/in/sivaji-donga-732a13275" target="_blank" aria-label="My Linkdin"><svg
-                class="SocialHandle" viewBox="0 0 448 512">
-                <path
-                  d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
-              </svg></a>
+      <div class="logos" aria-label="Social links">
+        <a href="https://www.linkedin.com/in/sivaji-donga-732a13275" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg class="SocialHandle" viewBox="0 0 448 512" aria-hidden="true">
+            <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
+          </svg>
+        </a>
 
-            <a href="https://github.com/sivaji932" target="_blank" aria-label="My github"><svg viewBox="0 0 496 512"
-                class="SocialHandle">
-                <path
-                  d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
-              </svg></a>
+        <a href="https://github.com/sivaji932" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg viewBox="0 0 496 512" class="SocialHandle" aria-hidden="true">
+            <path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
+          </svg>
+        </a>
 
-            <a href="mailto:dsivaji9100@gmail.com" target="_blank" aria-label="My G mail"><svg id="GmailLogo"
-                viewBox="0 0 512 512">
-                <path
-                  d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z" />
-              </svg></a>
-          </div>
-        </div>
+        <a href="mailto:dsivaji9100@gmail.com" aria-label="Email">
+          <svg id="GmailLogo" viewBox="0 0 512 512" aria-hidden="true">
+            <path d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z" />
+          </svg>
+        </a>
+      </div>
 
-        <div class="footer-bottom">
-          <article>
-            &#169; 2026
-          </article>
-          <article style="margin-left: 20px; font-size: 1.2rem; color: #b0b0b0;">
-            Visitors: <span id="visitor-count">Loading...</span>
-          </article>
-        </div>
+      <div class="footer-bottom">
+        <span>&#169; 2026 Sivaji Donga</span>
+        <span aria-hidden="true">&middot;</span>
+        <span>Visitors: <span id="visitor-count">Loading...</span></span>
       </div>
     </div>
   </footer>
@@ -746,40 +698,6 @@
 
       window.location.href = mailtoLink;
     }
-  </script>
-
-  <script>
-    const cursorInner = document.getElementById("cursor-inner");
-    const cursorOuter = document.getElementById("cursor-outer");
-    const links = document.querySelectorAll("a,label,button");
-
-    links.forEach((link) => {
-      link.addEventListener("mouseenter", () => {
-        cursorInner.classList.add("hover");
-        cursorOuter.classList.add("hover");
-      });
-
-      link.addEventListener("mouseleave", () => {
-        cursorInner.classList.remove("hover");
-        cursorOuter.classList.remove("hover");
-      });
-    });
-
-    document.addEventListener("mousemove", function (e) {
-      const posX = e.clientX;
-      const posY = e.clientY;
-
-      cursorInner.style.left = `${posX}px`;
-      cursorInner.style.top = `${posY}px`;
-
-      cursorOuter.animate(
-        {
-          left: `${posX}px`,
-          top: `${posY}px`,
-        },
-        { duration: 500, fill: "forwards" }
-      );
-    });
   </script>
 
 </body>

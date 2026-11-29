@@ -1,4 +1,80 @@
-var audio = document.getElementById("audioPlayer"), loader = document.getElementById("preloader"); function settingtoggle() { document.getElementById("setting-container").classList.toggle("settingactivate"), document.getElementById("visualmodetogglebuttoncontainer").classList.toggle("visualmodeshow"), document.getElementById("soundtogglebuttoncontainer").classList.toggle("soundmodeshow") } function playpause() { !1 == document.getElementById("switchforsound").checked ? audio.pause() : audio.play() } function visualmode() { document.body.classList.toggle("light-mode"), document.querySelectorAll(".needtobeinvert").forEach(function (e) { e.classList.toggle("invertapplied") }) } window.addEventListener("load", function () { loader.style.display = "none", document.querySelector(".hey").classList.add("popup") }); let emptyArea = document.getElementById("emptyarea"), mobileTogglemenu = document.getElementById("mobiletogglemenu"); function hamburgerMenu() { document.body.classList.toggle("stopscrolling"), document.getElementById("mobiletogglemenu").classList.toggle("show-toggle-menu"), document.getElementById("burger-bar1").classList.toggle("hamburger-animation1"), document.getElementById("burger-bar2").classList.toggle("hamburger-animation2"), document.getElementById("burger-bar3").classList.toggle("hamburger-animation3") } function hidemenubyli() { document.body.classList.toggle("stopscrolling"), document.getElementById("mobiletogglemenu").classList.remove("show-toggle-menu"), document.getElementById("burger-bar1").classList.remove("hamburger-animation1"), document.getElementById("burger-bar2").classList.remove("hamburger-animation2"), document.getElementById("burger-bar3").classList.remove("hamburger-animation3") } const sections = document.querySelectorAll("section"), navLi = document.querySelectorAll(".navbar .navbar-tabs .navbar-tabs-ul li"), mobilenavLi = document.querySelectorAll(".mobiletogglemenu .mobile-navbar-tabs-ul li"); window.addEventListener("scroll", () => { let e = ""; sections.forEach(t => { let o = t.offsetTop; t.clientHeight, window.scrollY >= o - 200 && (e = t.getAttribute("id")) }), mobilenavLi.forEach(t => { t.classList.remove("activeThismobiletab"), t.classList.contains(e) && t.classList.add("activeThismobiletab") }), navLi.forEach(t => { t.classList.remove("activeThistab"), t.classList.contains(e) && t.classList.add("activeThistab") }) }); let mybutton = document.getElementById("backtotopbutton"); function scrollFunction() { document.body.scrollTop > 400 || document.documentElement.scrollTop > 400 ? mybutton.style.display = "block" : mybutton.style.display = "none" } function scrolltoTopfunction() { document.body.scrollTop = 0, document.documentElement.scrollTop = 0 } window.onscroll = function () { scrollFunction() };
+let mobileTogglemenu = document.getElementById("mobiletogglemenu");
+
+function hamburgerMenu() {
+    document.body.classList.toggle("stopscrolling");
+    document.getElementById("mobiletogglemenu").classList.toggle("show-toggle-menu");
+    document.getElementById("burger-bar1").classList.toggle("hamburger-animation1");
+    document.getElementById("burger-bar2").classList.toggle("hamburger-animation2");
+    document.getElementById("burger-bar3").classList.toggle("hamburger-animation3");
+}
+
+function hidemenubyli() {
+    document.body.classList.toggle("stopscrolling");
+    document.getElementById("mobiletogglemenu").classList.remove("show-toggle-menu");
+    document.getElementById("burger-bar1").classList.remove("hamburger-animation1");
+    document.getElementById("burger-bar2").classList.remove("hamburger-animation2");
+    document.getElementById("burger-bar3").classList.remove("hamburger-animation3");
+}
+
+const sections = document.querySelectorAll("section[id]");
+const navLi = document.querySelectorAll(".navbar .navbar-tabs .navbar-tabs-ul li");
+const mobilenavLi = document.querySelectorAll(".mobiletogglemenu .mobile-navbar-tabs-ul li");
+const siteHeader = document.getElementById("site-header");
+
+function updateActiveNav() {
+    if (siteHeader) {
+        siteHeader.classList.toggle("is-scrolled", window.scrollY > 20);
+    }
+
+    let current = "home";
+    sections.forEach((section) => {
+        const sectionTop = section.offsetTop;
+        if (window.scrollY >= sectionTop - 220) {
+            current = section.getAttribute("id");
+        }
+    });
+
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24) {
+        current = "contact";
+    }
+
+    mobilenavLi.forEach((li) => {
+        li.classList.remove("activeThismobiletab");
+        if (current && li.classList.contains(current)) {
+            li.classList.add("activeThismobiletab");
+        }
+    });
+
+    navLi.forEach((li) => {
+        li.classList.remove("activeThistab");
+        if (current && li.classList.contains(current)) {
+            li.classList.add("activeThistab");
+        }
+    });
+}
+
+window.addEventListener("scroll", updateActiveNav);
+window.addEventListener("load", updateActiveNav);
+
+let mybutton = document.getElementById("backtotopbutton");
+
+function scrollFunction() {
+    if (!mybutton) return;
+    if (document.body.scrollTop > 400 || document.documentElement.scrollTop > 400) {
+        mybutton.style.display = "block";
+    } else {
+        mybutton.style.display = "none";
+    }
+}
+
+function scrolltoTopfunction() {
+    document.body.scrollTop = 0;
+    document.documentElement.scrollTop = 0;
+}
+
+window.onscroll = function () {
+    scrollFunction();
+};
 
 // Lightbox Functionality
 const lightbox = document.getElementById('lightbox');
@@ -252,4 +328,49 @@ if (countEl) {
       }
     }
   });
+})();
+
+/* STATS COUNT-UP ON SCROLL */
+(() => {
+  const statEls = document.querySelectorAll(".stat-value[data-count]");
+  if (!statEls.length) return;
+
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (prefersReducedMotion || !("IntersectionObserver" in window)) return;
+
+  const animateCount = (el) => {
+    const target = parseFloat(el.dataset.count);
+    const decimals = parseInt(el.dataset.decimals || "0", 10);
+    const suffix = el.dataset.suffix || "";
+    const duration = 700;
+    const start = performance.now();
+
+    const step = (now) => {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = (target * eased).toFixed(decimals);
+      el.textContent = `${current}${suffix}`;
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = `${target.toFixed(decimals)}${suffix}`;
+      }
+    };
+
+    requestAnimationFrame(step);
+  };
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          animateCount(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.4 }
+  );
+
+  statEls.forEach((el) => observer.observe(el));
 })();
