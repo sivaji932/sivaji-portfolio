@@ -187,29 +187,28 @@ if (countEl) {
         }
       ]
     },
-    labeling: {
-      title: "Serverless Image Labeling Pipeline on AWS",
-      subtitle: "Event-driven image processing using AWS AI services.",
+    seatify: {
+      title: "Seatify — Real-Time Cinema Seat Booking System",
+      subtitle: "Conflict-safe seat locking, auto-expiring holds, and live multi-tab synchronization.",
       description:
-        "An automated pipeline that detects objects in uploaded images with AWS Rekognition and draws bounding boxes using Python and Pillow. S3 events trigger Lambda processing, with IAM policies controlling access.",
+        "A full-stack demo built to showcase backend concurrency control. Uses PostgreSQL row-level locking (SELECT FOR UPDATE) with sorted seat IDs to prevent deadlocks and double-booking, native FastAPI WebSockets for instant cross-tab updates, and APScheduler for automated hold expiry and periodic resets without Redis.",
       features: [
-        "S3-triggered image processing",
-        "AI-based object detection",
-        "Bounding-box generation",
-        "AWS Lambda automation",
-        "IAM-based access control"
+        "Atomic all-or-nothing holds with SELECT FOR UPDATE row locking",
+        "UNIQUE database constraint and explicit seat state machine",
+        "Live multi-tab sync via native FastAPI WebSockets",
+        "Auto-expiring 2-minute holds and 6-hour full seat resets",
+        "Verified with a 50-concurrent-request load test"
       ],
-      tech: ["Python", "AWS Lambda", "Amazon S3", "Rekognition", "Pillow", "IAM"],
+      tech: ["Python", "FastAPI", "PostgreSQL (Neon)", "SQLAlchemy", "WebSockets", "APScheduler", "React (Vite)", "Render"],
       links: [
         {
           label: "GitHub Repository",
           icon: "src/png/github-light.png",
-          url: "https://github.com/sivaji932/AWS-Lambda-Image-Annotation-with-Rekognition.git"
+          url: "https://github.com/sivaji932/Seatify.git"
         },
         {
-          label: "LinkedIn",
-          icon: "src/png/linkedin.png",
-          url: "https://www.linkedin.com/posts/sivaji-donga-732a13275_aws-amazonrekognition-serverless-activity-7393684656690294785-df01"
+          label: "Live Demo",
+          url: "https://seatify-3qro.onrender.com/"
         }
       ]
     },
@@ -275,10 +274,14 @@ if (countEl) {
       anchor.setAttribute("aria-label", link.label);
       anchor.title = link.label;
 
-      const image = document.createElement("img");
-      image.src = link.icon;
-      image.alt = link.label;
-      anchor.appendChild(image);
+      if (link.icon) {
+        const image = document.createElement("img");
+        image.src = link.icon;
+        image.alt = link.label;
+        anchor.appendChild(image);
+      } else {
+        anchor.textContent = "\u2197";
+      }
       linksEl.appendChild(anchor);
     });
 

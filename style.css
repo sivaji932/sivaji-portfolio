@@ -2648,6 +2648,42 @@ screen and (max-width:500px) {
     line-height: 1.3;
 }
 
+.project-live-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+    margin-top: 4px;
+    padding: 3px 7px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 999px;
+    background: #111827;
+    color: #fff;
+    font-family: var(--font-body);
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.project-live-link svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.7;
+}
+
+.project-live-link:hover,
+.project-live-link:focus-visible {
+    border-color: #fff;
+    transform: translateY(-1px);
+}
+
 .project-card-description {
     font-family: var(--font-body);
     color: var(--oled-text-body);
